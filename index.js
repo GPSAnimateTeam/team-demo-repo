@@ -57,10 +57,20 @@ if (reversed == null) { reversed = false; }
 	// actions tween:
 	this.timeline.addTween(cjs.Tween.get(this).call(this.frame_0).wait(1));
 
+	// actions
+	this.text = new cjs.Text("GitHub", "26px 'Noto Sans Arabic Medium'");
+	this.text.textAlign = "center";
+	this.text.lineHeight = 58;
+	this.text.lineWidth = 100;
+	this.text.parent = this;
+	this.text.setTransform(481,271.85);
+
+	this.timeline.addTween(cjs.Tween.get(this.text).wait(1));
+
 	this._renderFirstFrame();
 
 }).prototype = p = new lib.AnMovieClip();
-p.nominalBounds = new cjs.Rectangle(0,0,0,0);
+p.nominalBounds = new cjs.Rectangle(941,557.9,-408,-227.59999999999997);
 // library properties:
 lib.properties = {
 	id: '4E34B3481A5ADC4C85D9016987E04AF9',
